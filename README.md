@@ -6,9 +6,20 @@ I build and profile model runtimes, training pipelines, and evaluation infrastru
 My work connects a concrete bottleneck or correctness failure to a small implementation,
 reproducible evidence, and upstream review.
 
-[Portfolio](https://yinli-systems.github.io/Kevin-Li-2025.github.io/) · [Upstream contributions](UPSTREAM.md) · [Project index](PROJECTS.md) · [Contribution workspaces](FORKS.md)
+[Portfolio](https://yinli-systems.github.io/Kevin-Li-2025.github.io/) · [Upstream contributions](UPSTREAM.md) · [Hugging Face](https://huggingface.co/epode-ai) · [Project index](PROJECTS.md) · [Contribution workspaces](FORKS.md)
+
+## Selected publications
+
+- **EPIC: Epitope–Paratope Interleaved Contact Learning for Antibody–Antigen Interface Prediction** — NeurIPS 2026 AI4DD Workshop, accepted; equal contribution. [Announcement](https://www.clickmab.com/en/news/epic-neurips-2026-ai4dd/).
+- **Decomposing LLM Self-Correction: The Accuracy-Correction Paradox and Error Depth Hypothesis** — sole-author preprint. Introduces the Accuracy-Correction Paradox and Error Depth Hypothesis; extended to table reasoning in the [ACL 2026 SURGeLLM Workshop](https://aclanthology.org/2026.surgellm-1.19/). [arXiv](https://arxiv.org/abs/2601.00828).
+- **L20-Edu-135M: An Auditable Single-GPU Study of Data-Efficient Small Language Modeling** — sole-author preprint. [arXiv](https://arxiv.org/abs/2606.22189).
+- **When JSON Is Not Enough: Semantic Reliability of Schema-Constrained LLM Ordering Agents** — sole-author preprint; introduces OrderBench. [arXiv](https://arxiv.org/abs/2607.18261).
+- **Transformer Beyond Semantics: Next-Generation Transformer Integrating Emotional Representations** — IEEE ACAI 2025, with Qingshi Wang; **Excellent Oral Presentation certificate**. [DOI](https://doi.org/10.1109/ACAI68217.2025.11406458).
+- **Theoretical Analysis of Positional Encodings in Transformer Models: Impact on Expressiveness and Generalization** — sole-author preprint. [arXiv](https://arxiv.org/abs/2506.06398).
 
 ## Selected upstream contributions
+
+**Official release acknowledgment:** named in the [Apache DataFusion 55.0.0 release announcement](https://github.com/apache/datafusion-site/blob/ecfd190b9aecbe0523071c458ac0746aaf8f7e42/content/blog/2026-08-25-datafusion-55.0.0.md#L203-L208) (August 2026) for contributions to bounding external-sort spill-merge memory use ([PR #23066](https://github.com/apache/datafusion/pull/23066)).
 
 | Project | Contribution | Evidence |
 |---|---|---|
@@ -31,9 +42,10 @@ The [full record](UPSTREAM.md) keeps authored PRs, adopted changes, reviews, and
 
 | Project | What to inspect |
 |---|---|
+| **[Epode](https://huggingface.co/epode-ai)** | From-scratch sparse mixture-of-experts language model family, with research on data curation, pretraining, post-training and evaluation. Checkpoint availability varies by model. |
 | **[Single-GPU Inference Lab](https://github.com/yinli-systems/single-gpu-inference-lab)** | Request-level prefill cost geometry, full-engine profiling, and measured serving changes. Raw artifacts, cross-hardware controls, and negative results accompany the claims. [Start with the report](https://github.com/yinli-systems/single-gpu-inference-lab/blob/main/docs/when-token-budgets-lie.md). |
 | **[L20 Pretraining Lab](https://github.com/yinli-systems/l20-pretraining-lab)** | A released **1.100B** language model trained from scratch on **20.0B prediction tokens** on one L20, with frozen evaluation records. Multimodal work is a separate research track, not a promoted all-purpose release. [Language model card](https://github.com/yinli-systems/l20-pretraining-lab/blob/main/pretraining/MODEL_CARD.md). |
-| **[L20-CodeForge](https://github.com/yinli-systems/L20-CodeForge)** | Executable-code evaluation and verifier-guided inference, with full-suite artifacts, public/hidden-test separation, and a separate model-weight retention audit. [Reproduction guide](https://github.com/yinli-systems/L20-CodeForge/blob/main/REPRODUCIBILITY.md). |
+| **[L20-Edu-135M](https://github.com/yinli-systems/l20-edu-135m-pretrain)** | Auditable single-GPU pretraining and post-training with matched baseline evaluation and documented negative results. [Paper](https://arxiv.org/abs/2606.22189). |
 
 ## Selected work under review
 
