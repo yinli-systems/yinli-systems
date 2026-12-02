@@ -130,6 +130,7 @@ successful repair; skipped PASS_TO_PASS tests retain their separate maintenance 
 
 | Record | Contribution type |
 |---|---|
+| [DataFusion #24227](https://github.com/apache/datafusion/pull/24227) | Reviewed Parquet RLE/dictionary-read implementation; benchmark analysis identified up to ~9× regressions on high-cardinality GROUP BY workloads, cited by the PR author in follow-up discussion. Review, not authored PR. |
 | [DataFusion #24890](https://github.com/apache/datafusion/pull/24890) | Review contribution; not an authored implementation PR. |
 | [Gradio #13556](https://github.com/gradio-app/gradio/issues/13556) → [upstream fix #13580](https://github.com/gradio-app/gradio/pull/13580) | Issue report and linked upstream remediation; the fix is not counted as my authored PR. |
 | [PyTorch #188023](https://github.com/pytorch/pytorch/issues/188023) | Negative-stride DLPack process-abort report; separate from the merged scikit-learn workaround. |
