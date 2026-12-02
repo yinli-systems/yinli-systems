@@ -9,6 +9,10 @@ commit, review participation, issue reports, and open proposals. Repository name
 are not a substitute for the scope of a change. The linked upstream record is
 authoritative if a status changes after this snapshot.
 
+## Official release acknowledgment
+
+Named in the [Apache DataFusion 55.0.0 release announcement](https://github.com/apache/datafusion-site/blob/ecfd190b9aecbe0523071c458ac0746aaf8f7e42/content/blog/2026-08-25-datafusion-55.0.0.md#L203-L208) (2026-08-25) for work on bounding external-sort spill-merge memory use through configurable merge fan-in ([PR #23066](https://github.com/apache/datafusion/pull/23066)). This is an official release acknowledgment, not an individual award.
+
 ## Representative engineering work
 
 ### Generate/derender logprob correctness · vLLM
