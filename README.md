@@ -12,7 +12,7 @@ Birmingham.
 
 | Project | Result |
 |---|---|
-| **[Epode](https://huggingface.co/epode-ai)** | Sparse MoE language models designed and pretrained from scratch, from 0.5B to 7B parameters. Research checkpoints; availability varies by model. |
+| **[Epode](https://github.com/yinli-systems/epode)** | Sparse MoE language models designed and pretrained from scratch, from 0.5B to 15B parameters (Odyssey 15B in training). [Source](https://github.com/yinli-systems/epode) · [Hugging Face](https://huggingface.co/epode-ai). |
 | **[Single-GPU Inference Lab](https://github.com/yinli-systems/single-gpu-inference-lab)** | Request-level prefill cost modelling and GPU serving optimization. [Technical report](https://github.com/yinli-systems/single-gpu-inference-lab/blob/main/docs/when-token-budgets-lie.md) · [Measured results](https://github.com/yinli-systems/single-gpu-inference-lab/tree/main/benchmarks/results). |
 | **[L20 Pretraining Lab](https://github.com/yinli-systems/l20-pretraining-lab)** | 1.10B language model trained on 20B prediction tokens using one NVIDIA L20; 36-checkpoint matched evaluation. [Model card](https://github.com/yinli-systems/l20-pretraining-lab/blob/main/pretraining/MODEL_CARD.md). |
 | **[L20-Edu-135M](https://github.com/yinli-systems/l20-edu-135m-pretrain)** | Auditable small-model pretraining, matched baselines and negative post-training findings. [Paper](https://arxiv.org/abs/2606.22189). |
